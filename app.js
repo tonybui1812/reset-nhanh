@@ -58,6 +58,7 @@
   // Init Profile, Solo Games & Friends Room Modules
   const profile = window.initProfile(audio, switchTab);
   window.initGames(audio, addEnergy, profile.track);
+  window.initExtraGames(audio, addEnergy, profile.track);
   window.initFriends(audio, addEnergy, () => switchTab("friends"), profile.track);
 
   // =========================================================
